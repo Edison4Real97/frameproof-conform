@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "rate": "24/1",
+  "thumbnailMaeThreshold": 5,
+  "assets": {
+    "clip-A": {
+      "file": "original.mov",
+      "sha256": "REPLACE_WITH_64_HEX_CHARACTERS_FROM_INSPECT"
+    }
+  },
+  "clips": [
+    { "asset": "clip-A", "from": 0, "to": 48, "at": 0 }
+  ]
+}

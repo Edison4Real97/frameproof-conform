@@ -1,0 +1,17 @@
+# Runtime outputs, local media and manifests
+node_modules/
+example-run*/
+coverage/
+reports/
+local-qc/
+.env
+.env.*
+*.mov
+*.mp4
+*.mxf
+*.wav
+*.nut
+*.drp
+*.fcpxml
+*.zip
+.DS_Store
